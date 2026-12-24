@@ -3,6 +3,10 @@
 !/.gitignore
 !/index.html
 !/serve.mjs
+!/robots.txt
+!/sitemap.xml
+!/favicon.ico
+!/site.webmanifest
 !/fonts/
 !/img/
 !/js/
