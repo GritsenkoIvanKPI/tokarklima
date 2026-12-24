@@ -3,6 +3,8 @@
 !/.gitignore
 !/index.html
 !/serve.mjs
+!/build-css.mjs
+!/tailwind.config.js
 !/robots.txt
 !/sitemap.xml
 !/favicon.ico
