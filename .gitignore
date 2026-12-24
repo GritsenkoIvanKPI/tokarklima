@@ -1,0 +1,10 @@
+# Only the website itself is published
+/*
+!/.gitignore
+!/index.html
+!/serve.mjs
+!/fonts/
+!/img/
+!/js/
+.DS_Store
+/img/logo-mark.svg

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="100 160 810 710" role="img" aria-label="Tokar Klima">
+<defs><linearGradient id="ice" gradientUnits="userSpaceOnUse" x1="760" y1="220" x2="260" y2="800"><stop offset="0" stop-color="#dcf3f4"/><stop offset=".5" stop-color="#cce4e8"/><stop offset="1" stop-color="#a6cbd9"/></linearGradient>
+<linearGradient id="ice2" gradientUnits="userSpaceOnUse" x1="500" y1="0" x2="0" y2="100"><stop offset="0" stop-color="#d8eff1"/><stop offset="1" stop-color="#bddae3"/></linearGradient></defs>
+<g fill="none" stroke="url(#ice)" stroke-width="37">
+<path d="M137 425C165 310 270 190 470 190 560 190 640 212 714 255"/>
+<path d="M757 306L786 378C804 424 876 440 876 565 870 720 730 838 540 838 340 834 200 700 155 562"/>
+<path d="M122 506L345 436C402 420 440 442 441 490 441 536 403 553 370 548 333 543 312 520 309 486"/>
+<path d="M243 466L293 600" stroke-width="38"/>
+<path d="M740 314L803 297C848 288 853 342 814 353L776 364" stroke-width="31"/><path d="M806 348L856 394" stroke-width="32"/>
+<path d="M245 386L592 285M445 787L745 688" stroke-width="10"/>
+</g>
+<g fill="url(#ice2)" fill-rule="evenodd">
+<g transform="translate(446 392) rotate(-18)"><path d="M0 0H40V58L110 0H162L82 68 142 148H94L40 88V148H0Z"/><path d="M152 132L204 4H280L308 140H268L263 112H200L192 132ZM212 82H258L249 34H232Z"/></g>
+<g transform="translate(312 628) rotate(-18)"><path d="M0 0H31V42L66 0H104L58 50 108 104H68L31 64V104H0Z"/><path d="M130 0H160V77H205V104H130Z"/><path d="M219 0H249V104H219Z"/><path d="M266 104V0H295L322 44 349 0H378V104H349V50L322 92 295 50V104Z"/><path d="M388 104L431 0H465L508 104H475L467 84H428L420 104ZM438 60H457L448 33Z"/></g>
+</g></svg>
